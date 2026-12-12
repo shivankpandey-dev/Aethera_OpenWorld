@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Aethera Open World</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#fff;font:600 14px/1.4 system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block}
+#hud{position:fixed;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-sizing:border-box}
+#info{position:absolute;top:calc(env(safe-area-inset-top) + 10px);left:12px;text-shadow:0 1px 3px #000}
+#bar{position:absolute;top:calc(env(safe-area-inset-top) + 8px);right:10px;display:flex;gap:6px;pointer-events:auto}
+button{font:inherit;color:#fff;background:#0008;border:1px solid #fff5;border-radius:10px;padding:8px 12px}
+button.on{background:#2e9e6a;border-color:#9fe8c0}
+#act{position:absolute;right:16px;bottom:calc(env(safe-area-inset-bottom) + 24px);display:flex;flex-direction:column;gap:12px;pointer-events:auto}
+#act button{width:72px;height:72px;border-radius:50%}
+#jr,#jk{position:fixed;display:none;border-radius:50%}
+#jr{width:110px;height:110px;margin:-55px;border:2px solid #fff6}#jk{width:48px;height:48px;margin:-24px;background:#fff7}
+#menu{position:fixed;inset:0;background:linear-gradient(#0b2a4a,#1d6b5a 70%,#c9a24a);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px}
+h1{font:700 38px/1.1 Georgia,serif;margin:0}#menu p{margin:0;max-width:34ch;opacity:.85}#menu .row{display:flex;gap:8px}
+#menu .go{font-size:18px;padding:12px 34px;background:#e8b04a;color:#251a05;border-color:#e8b04a}
+#toast{position:absolute;bottom:90px;left:0;right:0;text-align:center;text-shadow:0 1px 3px #000}
+</style></head><body>
+<div id="hud"><div id="info"></div><div id="bar"><button id="save">Save</button><button data-q="low">Low</button><button data-q="med">Med</button><button data-q="high">High</button></div>
+<div id="act"><button id="run">Run</button><button id="jump">Jump</button></div><div id="toast"></div></div><div id="jr"></div><div id="jk"></div>
+<div id="menu"><h1>Aethera</h1><p>An open world of rivers, villages and mountains. Left side moves, right side looks.</p>
+<div class="row" id="mq"><button data-q="low">Low</button><button data-q="med" class="on">Medium</button><button data-q="high">High</button></div>
+<button class="go" id="play">New journey</button><button id="cont" style="display:none">Continue</button></div>
+<script type="module" src="main.js"></script></body></html>
