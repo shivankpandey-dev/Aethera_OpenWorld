@@ -1,0 +1,4 @@
+{"name":"aethera-open-world","version":"0.1.0","private":true,"type":"module",
+ "scripts":{"serve":"python3 -m http.server 8080","test":"node tools/test_world.mjs","assets":"SECS=32 python3 tools/gen_assets.py",
+  "prep":"rm -rf www && mkdir -p www && cp -r index.html main.js world.js libs assets www/","android:sync":"npm run prep && npx cap sync android"},
+ "dependencies":{"@capacitor/android":"^6.1.0","@capacitor/cli":"^6.1.0","@capacitor/core":"^6.1.0"}}
